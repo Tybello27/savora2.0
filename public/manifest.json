@@ -1,0 +1,43 @@
+{
+  "name": "Savora — Savings Challenge Tracker",
+  "short_name": "Savora",
+  "description": "A premium offline-first savings challenge tracker for goals, streaks, milestones, reminders, analytics, and deposits.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#047857",
+  "categories": ["finance", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Deposit",
+      "short_name": "Deposit",
+      "description": "Record a new savings deposit",
+      "url": "/?action=deposit",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Create Challenge",
+      "short_name": "Challenge",
+      "description": "Start a new savings challenge",
+      "url": "/?action=challenge",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
